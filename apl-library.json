@@ -1,20 +1,20 @@
 {
-  "name": "octave_kernel",
-  "package": "octave_kernel",
-  "version": "1.0.0",
-  "title": "مكتبة octave_kernel — مكتبة octave_kernel للغة APL للغة APL",
-  "description": "مكتبة octave_kernel للغة APL. كلمات عربية للغة APL تلف حزمة octave_kernel.",
-  "entry": "octave_kernel_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "octave_kernel"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "octave_kernel"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-octave_kernel"
+ "name": "octave_kernel",
+ "package": "octave_kernel",
+ "version": "1.0.0",
+ "title": "مكتبة octave_kernel للغة APL",
+ "description": "مكتبة octave_kernel للغة APL. كلمات عربية للغة APL تلف حزمة octave_kernel.",
+ "entry": "octave_kernel_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "octave_kernel"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "octave_kernel"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-octave_kernel"
 }
