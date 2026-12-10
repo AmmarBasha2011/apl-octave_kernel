@@ -3,7 +3,7 @@
  "package": "octave_kernel",
  "version": "1.0.0",
  "title": "مكتبة octave_kernel للغة APL",
- "description": "مكتبة octave_kernel للغة APL. كلمات عربية للغة APL تلف حزمة octave_kernel.",
+ "description": "تشغيل Octave داخل Jupyter بأسماء عربية: نواة الحوسبة وإخراج الرسوم.",
  "entry": "octave_kernel_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
