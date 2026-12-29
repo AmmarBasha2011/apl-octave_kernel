@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة octave_kernel للغة APL
 
 مكتبة octave_kernel للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `octave_kernel`.
